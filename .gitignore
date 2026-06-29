@@ -1,0 +1,18 @@
+# Local personalization
+config.local.yaml
+*.local.yaml
+.env
+
+# Python/runtime artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated layout outputs
+layout_out/
+outputs/
+*.log
+
+# OS/editor artifacts
+.DS_Store
+Thumbs.db

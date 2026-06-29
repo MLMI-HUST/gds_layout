@@ -1,0 +1,4 @@
+interface:
+  display_name: "GDS Layout"
+  short_description: "Generate Python-driven GDS layouts for nanofabrication."
+  default_prompt: "Use $gds-layout to generate a parameterized Python script and matching GDS file for a nanofabrication layout."

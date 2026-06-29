@@ -1,0 +1,11 @@
+---
+# Default configuration template.
+# Copy this file to config.local.yaml for local overrides.
+# config.local.yaml must not be committed.
+
+local_repo_path: ~/MLMI-HUST/gds-layout
+git_level: beginner
+
+# Preferred default backend for generated GDS layouts.
+# Supported values depend on the local Python environment.
+default_backend: gdstk
